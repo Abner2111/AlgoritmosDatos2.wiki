@@ -79,3 +79,13 @@ Pointers can point to pointers. They are declared in the following way:
 `q = &p;`
 
 `int*** r = &q`
+
+## Pointers as function arguments - call by reference
+
+The memory allocated to an application is divided in the Heap, Stack, Static/Global and the Code.
+
+Global variables can be accessed and modified anywhere in the program.
+
+In the Stack, the local variables are located. These can only be accessed by the function that it was created from.
+
+
