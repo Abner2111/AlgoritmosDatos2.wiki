@@ -1,0 +1,81 @@
+# Introduction to pointers
+
+## Creation of variables
+
+When a variable is created, it is assigned cells of memory. The amount of cells depends on the data type: 
+* int: 4 bytes
+* char: 1 byte
+* float: 4 bytes
+* ...
+When the variable is initialized it writes the value in the respective memory cells.
+
+## Pointers
+
+Pointers are variables that store address of another variable.
+Using operators, you can get the data stored in the pointer (which is an address).
+
+To **create a pointer** you have to specify the data of type of the variables which address you want to store.
+
+For example. If you create a variable "a" and it is stored in the cell 204, and create a pointer "P" that is stored in cell 64 you will get the following behavior:
+
+`int a; //variable`
+
+`int *P;  //pointer`
+
+`p = &a;`
+
+`a = 5;`
+
+`print P` //204
+
+`print &a` //204
+
+`print &P` //64
+
+`print *P` //5 dereferencing
+
+`*p = 8` //operating by reference
+
+`print a //8`
+
+# Working with pointers
+
+## Pointer arithmetic
+
+If  a pointer p if referencing an integer at 2002, p+1 will reference an integer at 2006, because an integer takes 4 bytes. The bytes skipped on the pointer increment will depend on the data type.
+
+## Pointer types, void pointer, pointer arithmetic
+
+Why strong types
+
+why not some generic type?
+
+The size and construction of different data types are different. This affects the operations performed on the pointers of the different data types. 
+
+`int *p`
+
+`p = %a`
+
+`print p //200`
+
+`print *p //look at 4 bytes starting at 200`
+
+### Void pointers
+
+These are pointers that are not mapped to an specific data type. They can not store data that is not an address. 
+
+## Pointer to pointer
+
+Pointers can point to pointers. They are declared in the following way:
+
+`int x = 5;`
+
+`int* p;`
+
+`p = &x;`
+
+`int** q;`
+
+`q = &p;`
+
+`int*** r = &q`
