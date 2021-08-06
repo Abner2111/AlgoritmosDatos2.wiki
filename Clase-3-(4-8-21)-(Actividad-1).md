@@ -1,4 +1,4 @@
-# Introduction to pointers
+# Introduction to pointers in C/C++
 
 ## Creation of variables
 
@@ -112,5 +112,13 @@ If you declare an array called A, you can access the elements inside it in the f
 
 ## Arrays as function arguments
 
-When an array is passed as an argument for a function, the compiler interprets it 
+When an array is passed as an argument for a function, the compiler interprets it and creates a pointer to the first element of the array. They are always passed by reference to a function. So if you pass an array with 5 elements to a function and inside the function try to loop through it, you can not know the size of the array, because you just have a pointer to the first element. To loop through the array inside the called function, you need to pass the size of the array as an argument too. 
 
+## Character arrays and pointers
+
+A **String** is a group or an array of characters
+
+* How to store Strings
+  * Size of array >= number of characters in string +1. the extra byte is to store a limiter character
+  * **rule** A string in C has to be null terminated ("\0")
+* Arrays are always passed to function by reference
