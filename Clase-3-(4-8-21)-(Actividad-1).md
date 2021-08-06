@@ -88,4 +88,16 @@ Global variables can be accessed and modified anywhere in the program.
 
 In the Stack, the local variables are located. These can only be accessed by the function that it was created from.
 
-
+`#include<stdio.h>`
+`void Increment(int* p){`
+    `*p = *p+1;`
+    `printf("Address of variable a in increment = %d\n", p);`
+`}`
+`int main() {`
+    `int a;`
+    `a = 10;`
+    `printf("a = %d\n", a);`
+    `Increment(&a);`
+    `printf("The address of the variable in main is = %d\n", &a);`
+    `printf("a = %d\n", a);`
+`}`
