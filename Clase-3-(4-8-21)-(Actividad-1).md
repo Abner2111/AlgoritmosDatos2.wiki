@@ -101,3 +101,16 @@ In the Stack, the local variables are located. These can only be accessed by the
     `printf("The address of the variable in main is = %d\n", &a);`
     `printf("a = %d\n", a);`
 `}`
+
+## Pointers and arrays
+
+when you declare an array, the program assigns continues memory cells, with size depending on the data type and the amount of elements for the array. This continuity makes it useful to use pointer arithmetic to operate with the values in the array. 
+
+If you declare an array called A, you can access the elements inside it in the following way:
+* **Address**: &A[ i ] or (A+i)
+* **Value**: A[ i ] or *(A+i)
+
+## Arrays as function arguments
+
+When an array is passed as an argument for a function, the compiler interprets it 
+
