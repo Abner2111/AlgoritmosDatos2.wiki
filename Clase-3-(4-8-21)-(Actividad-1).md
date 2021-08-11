@@ -122,3 +122,17 @@ A **String** is a group or an array of characters
   * Size of array >= number of characters in string +1. the extra byte is to store a limiter character
   * **rule** A string in C has to be null terminated ("\0")
 * Arrays are always passed to function by reference
+
+## Pointers and dynamic memory
+
+Any application's memory can be divided in 4 sections:
+
+* **Heap**
+  * 
+* **Stack**
+  * Function calls
+  * Local variables
+* **Static/Global**
+  * global
+* **Code**
+  * Instructions
